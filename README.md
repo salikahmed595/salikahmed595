@@ -1,151 +1,119 @@
-<!-- SEO: Salik Ahmed | AI Engineer | AI Automation Architect | AI Product Builder | Voice AI | n8n | LangChain | OpenAI | Vapi | FastAPI | Python | Node.js | TypeScript | AI Calling Agent | Workflow Automation | AI Showroom | Pakistan AI Developer | Freelance AI Engineer -->
+<!-- Banner -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24c6dc&height=230&section=header&text=Salik%20Ahmed&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Product%20Builder%20%C2%B7%20Voice%20Agents%20%C2%B7%20Automation%20Architect&descSize=18&descAlignY=58" alt="Salik Ahmed banner" />
 
 <div align="center">
 
-<h1> Hi, I'm Salik Ahmed</h1>
+<a href="https://github.com/salikahmed595">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=24C6DC&center=true&vCenter=true&width=700&lines=I+build+AI+agents+that+actually+ship+%F0%9F%9A%80;Voice+AI+that+calls%2C+qualifies+%26+books+%F0%9F%93%9E;Automations+that+run+your+business+on+autopilot+%E2%9A%99%EF%B8%8F;From+idea+to+deployment%2C+end+to+end+%F0%9F%A7%A0" alt="Typing animation" />
+</a>
 
-<h3> AI Product Builder</h3>
+<br/>
 
-<p><em>I build intelligent AI products, autonomous voice agents & end-to-end automation systems<br/>that help businesses scale smarter — not harder.</em></p>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/salikahmed110)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/salikbuilds/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/salikahmed595)
+<a href="https://linkedin.com/in/salikahmed110"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://www.instagram.com/salikbuilds/"><img src="https://img.shields.io/badge/Instagram-@salikbuilds-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+<img src="https://komarev.com/ghpvc/?username=salikahmed595&label=Profile+views&color=24c6dc&style=for-the-badge" alt="Profile views"/>
 
 </div>
 
 ---
 
-## 🚀 About Me
+## 👋 Hey, I'm Salik
 
-I'm **Salik Ahmed** — an **AI Engineer & Automation Architect** who builds full-stack AI products from idea to deployment. I specialise in:
+I turn **"wouldn't it be cool if..."** into **production-ready AI products**. Agents that talk, systems that think, workflows that never sleep, built for businesses that want to scale smarter, not harder.
 
-- **AI Agents & LLM Applications** — GPT-4, Claude, LangChain, custom agent pipelines
-- **Voice AI Systems** — Autonomous outbound calling agents using Vapi AI
-- **No-Code / Low-Code Automation** — n8n, Make.com, Zapier enterprise workflows
-- **Full-Stack AI Web Apps** — FastAPI · Node.js · React · Vercel · Docker
-- **AI Product Architecture** — Designing scalable, production-ready AI systems
+> 💼 **Open for freelance projects, collaborations and consulting** on AI products and automation.
 
-> ✨ *Every project I build is production-ready, business-focused, and powered by the latest AI.*
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🧠 What I build
+- 🤖 **AI Agents & LLM apps**: GPT-4, Claude, LangChain, custom agent pipelines
+- 📞 **Voice AI**: autonomous outbound calling agents with Vapi
+- ⚙️ **Automation**: n8n, Make.com, Zapier workflows
+- 🌐 **Full-stack AI web apps**: FastAPI, Node.js, React, Docker, Vercel
+
+</td>
+<td width="50%" valign="top">
+
+### 🎯 How I work
+- ✅ Production-ready from day one
+- ✅ Business-focused: every build ties to a result
+- ✅ Idea → architecture → deployment, one person, no hand-offs
+- ✅ Powered by the latest AI models
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,fastapi,nodejs,ts,react,nextjs,docker,supabase,vercel,git,github&perline=11" alt="Tech stack icons" />
+
+<br/><br/>
+
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![Make](https://img.shields.io/badge/Make.com-6D00CC?style=for-the-badge&logo=make&logoColor=white)
+![Zapier](https://img.shields.io/badge/Zapier-FF4F00?style=for-the-badge&logo=zapier&logoColor=white)
+![Vapi](https://img.shields.io/badge/Vapi_Voice_AI-24C6DC?style=for-the-badge&logoColor=white)
+
+</div>
 
 ---
 
 ## 🌟 Featured Projects
 
-### 🖥️ [AI Showroom — Frontend](https://github.com/salikahmed595/ai-showroom-frontend)
-> **A premium AI product marketplace UI** — Browse, discover & interact with cutting-edge AI tools. Live on Vercel.
-
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Vercel](https://img.shields.io/badge/Vercel-000?style=flat-square&logo=vercel&logoColor=white)
-
-**✅ Live Demo · ✅ Responsive Design · ✅ API-Connected · ✅ Deployed**
-
----
-
-### ⚙️ [AI Showroom — Backend](https://github.com/salikahmed595/ai-showroom-backend)
-> **Production-grade FastAPI backend** powering the AI Showroom — Dockerized, secured, OpenAI-integrated.
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
-
-**✅ Dockerized · ✅ REST API · ✅ Auto-Docs (Swagger) · ✅ Secure**
+| | Project | What it does | Stack |
+|---|---|---|---|
+| 📞 | **[AI Calling Agent](https://github.com/salikahmed595/ai-calling-agent)** | Autonomous voice agent that makes outbound calls, qualifies leads and books appointments on its own | `Voice AI` `Vapi` |
+| 🏠 | **[Real Estate Leads (n8n)](https://github.com/salikahmed595/real-estate-leads-n8n)** | Full lead pipeline on autopilot: Capture → Qualify → Notify → Follow-up | `n8n` `AI` `CRM` |
+| 🖥️ | **[AI Showroom: Frontend](https://github.com/salikahmed595/ai-showroom-frontend)** | Premium marketplace UI to browse and try AI tools. Live on Vercel | `React` `Vercel` |
+| ⚙️ | **[AI Showroom: Backend](https://github.com/salikahmed595/ai-showroom-backend)** | Dockerized FastAPI backend with OpenAI integration and Swagger docs | `FastAPI` `Docker` `OpenAI` |
+| 🎥 | **[Screen Recorder Pro](https://github.com/salikahmed595/screen-recorder-pro)** | Free in-browser screen recorder: face cam, voice, laser pointer. No install, no upload | `Browser` `Open Source` |
+| 🧩 | **[AI Product](https://github.com/salikahmed595/ai-product)** | End-to-end AI-powered application | `TypeScript` |
+| 💬 | **[Agent Frontend](https://github.com/salikahmed595/agent-frontend)** | Modern interface for talking to AI agents | `Frontend` |
+| 🎓 | **[AI Basics](https://github.com/salikahmed595/AI-Basics)** | Step-by-step AI/ML learning path, from Python fundamentals to ML projects | `Python` `Learning` |
 
 ---
 
-### 📞 [AI Calling Agent](https://github.com/salikahmed595/ai-calling-agent)
-> **Autonomous AI voice agent** that makes outbound calls, qualifies leads & books appointments automatically.
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Vapi](https://img.shields.io/badge/Vapi_AI-6C47FF?style=flat-square&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-
-**✅ Voice AI · ✅ Lead Qualification · ✅ Auto Scheduling · ✅ Analytics**
-
----
-
-### 🏠 [Real Estate Leads — n8n](https://github.com/salikahmed595/real-estate-leads-n8n)
-> **Fully automated real estate lead pipeline** — Capture → Qualify → Notify → Follow-up, all on autopilot.
-
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
-![Google Sheets](https://img.shields.io/badge/Google_Sheets-34A853?style=flat-square&logo=googlesheets&logoColor=white)
-![Vapi](https://img.shields.io/badge/Vapi_AI-6C47FF?style=flat-square&logoColor=white)
-
-**✅ Zero-Code · ✅ AI-Qualified · ✅ CRM Integration · ✅ Plug & Play**
-
----
-
-### 🎓 [AI Basics](https://github.com/salikahmed595/AI-Basics)
-> **Structured AI/ML learning repository** — From Python fundamentals to machine learning projects, step by step.
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-
-**✅ Beginner-Friendly · ✅ Project-Based · ✅ Well-Documented · ✅ Open Source**
-
----
-
-### [Screen Recorder Pro](https://github.com/salikahmed595/screen-recorder-pro)
-> **Free browser-based screen recorder** with face cam overlay, voice, laser pointer & more. No install, no upload.
-
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![WebRTC](https://img.shields.io/badge/WebRTC-333?style=flat-square&logo=webrtc&logoColor=white)
-
-**✅ No Install · ✅ Face Cam Overlay · ✅ Voice Recording · ✅ Open Source**
-
----
-
-### [AI Product](https://github.com/salikahmed595/ai-product)
-> **Full-stack AI product** — End-to-end AI-powered application built with TypeScript.
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-
-**✅ TypeScript · ✅ Full-Stack · ✅ AI-Powered · ✅ Production Ready**
-
----
-
-### [Agent Frontend](https://github.com/salikahmed595/agent-frontend)
-> **AI Agent frontend interface** — Modern frontend for AI agent interactions.
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-
-**✅ AI Agent · ✅ Modern UI · ✅ Interactive · ✅ Open Source**
-
----
-
-## 🏆 Expertise & Keywords
-
-`AI Engineer` `AI Automation` `AI Product Builder` `Voice AI` `AI Calling Agent`
-`LangChain Developer` `OpenAI GPT-4` `n8n Automation` `Vapi AI` `FastAPI Developer`
-`Python Developer` `Node.js` `TypeScript` `Supabase` `Docker`
-`No-Code Automation` `Workflow Automation` `Lead Generation AI` `AI Agent` `LLM Apps`
-`Full-Stack Developer` `AI Startup` `Freelance AI Engineer` `AI SaaS`
-
----
-
-## 📫 Let's Build Something Amazing
-
-> I'm available for freelance projects, collaborations, and consulting on AI products & automation.
+## 📊 GitHub Stats
 
 <div align="center">
 
-[![LinkedIn — Let's Connect](https://img.shields.io/badge/LinkedIn-Connect_Now-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/salikahmed110)
-[![Instagram — Follow My Work](https://img.shields.io/badge/Instagram-Follow_@salikbuilds-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/salikbuilds/)
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=salikahmed595&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=24c6dc&icon_color=24c6dc" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=salikahmed595&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=24c6dc" alt="Top languages" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=salikahmed595&theme=tokyonight&hide_border=true&background=0f0c29&ring=24c6dc&fire=24c6dc&currStreakLabel=24c6dc" alt="GitHub streak" />
 
 </div>
 
 ---
 
+## 🤝 Work With Me
+
+Got a manual process eating your team's time? A lead list nobody follows up on? Let's automate it.
+
+- 📞 **AI voice agents** for outbound calling and appointment booking
+- ⚙️ **Workflow automation** for lead capture, qualification and follow-up
+- 🌐 **AI web apps** built and deployed end to end
+
 <div align="center">
-  <h3>🤖 "Building the future with AI — one automation at a time." 🚀</h3>
-  <p>
-    <strong>Salik Ahmed</strong> · AI Engineer · Automation Architect · AI Product Builder<br/>
-    <a href="https://github.com/salikahmed595">github.com/salikahmed595</a>
-  </p>
+
+<a href="https://linkedin.com/in/salikahmed110"><img src="https://img.shields.io/badge/💬_Message_me_on_LinkedIn-0A66C2?style=for-the-badge" alt="Message on LinkedIn"/></a>
+
+<br/><br/>
+
+*"Building the future with AI, one automation at a time."* 🚀
+
 </div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:24c6dc,50:302b63,100:0f0c29&height=120&section=footer" alt="footer" />
